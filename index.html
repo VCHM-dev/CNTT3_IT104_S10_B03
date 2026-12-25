@@ -24,10 +24,10 @@
       </ul>
     </nav>
     <div class="shop-tools">
-      <!-- Lí do: để người dùng có thể tìm kiếm sản phẩm dễ dàng hơn. Với đây chỉ là tìm kiếm sản phẩm,không có nội dung cần bảo mật -->
+      <!-- Tìm kiếm dùng GET vì GET đưa từ khóa lên thanh địa chỉ (?tu_khoa=...) nên có thể lưu, chia sẻ, tải lại được và không làm thay đổi dữ liệu trên máy chủ; POST dùng khi gửi dữ liệu làm thay đổi trạng thái trên máy chủ. -->
       <form class="search-form" action="/tim-kiem" method="get">
-        <label for="tu_khoa">Tìm</label>
-        <input type="text" id="tu_khoa" name="tu_khoa" placeholder="Ô gấp, áo mưa" required>
+        <label for="tu-khoa">Tìm</label>
+        <input type="text" id="tu-khoa" name="tu_khoa" placeholder="Ô gấp, áo mưa" required>
         <button type="submit">Tìm</button>
       </form>
       <a class="cart-link" href="https://example.com/gio-hang">Giỏ hàng (2)</a>
